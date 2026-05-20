@@ -33,3 +33,4 @@ PROYECTO=Gestor de Tareas
 VERSION=1.0
 AUTOR=Dilan
 
+<!-- Proyecto realizado con python -->
